@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add Chat List UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>ADD CHAT LIST UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+<section class="example">
+<h2>BASIC ADD CHAT LIST</h2>
+<form class="panel basic" id="basicForm">
+<h3>Add chat list</h3>
+<div class="two-col">
+<label class="field"><span>Name</span><div class="input-wrap"><span class="field-icon">▢</span><input name="basicName" value="Project Team" required></div></label>
+<label class="field"><span>Color</span><div class="input-wrap"><span class="dot orange"></span><select name="basicColor"><option>Golden Gate Bridge</option><option>Dodger blue</option><option>Chinese violet</option><option>Veronica</option><option>Sugus green</option></select></div></label>
+</div>
+<label class="field invite-label"><span>Invite team member</span><div class="input-wrap"><span class="field-icon">✉</span><input id="basicInvite" placeholder="Name or email, comma separated"><select id="basicPermission"><option>Can view</option><option>Full access</option></select></div></label>
+<p class="hint">Only people invited in this list can access</p>
+<div class="members" id="basicMembers"><div class="member"><span class="member-avatar">J</span><strong>Janiya (you)</strong><span class="permission">Full access</span><button type="button" class="remove" aria-label="Remove Janiya">×</button></div></div>
+<div class="form-actions"><button type="reset" class="btn secondary">Cancel</button><button type="submit" class="btn primary">Add list</button></div>
+</form>
+</section>
+
+<section class="example premium-example">
+<h2>PREMIUM ADD CHAT LIST</h2>
+<form class="panel premium" id="premiumForm">
+<div class="panel-title"><span class="title-icon">▣</span><h3>Add chat list</h3></div>
+<div class="two-col">
+<label class="field floating"><span>Name</span><div class="input-wrap"><span class="field-icon">▢</span><input name="premiumName" value="Project Team" required></div></label>
+<div class="field floating color-field"><span>Color</span><div class="input-wrap color-trigger-wrap"><span class="dot orange" id="selectedDot"></span><button type="button" id="colorTrigger" class="color-trigger">Golden Gate Bridge</button><span class="caret">⌄</span></div>
+<div class="color-menu" id="colorMenu">
+<button type="button" data-color="Dodger blue" data-class="blue"><i class="dot blue"></i>Dodger blue</button>
+<button type="button" data-color="Chinese violet" data-class="violet"><i class="dot violet"></i>Chinese violet</button>
+<button type="button" data-color="Golden Gate Bridge" data-class="orange" class="chosen"><i class="dot orange"></i>Golden Gate Bridge</button>
+<button type="button" data-color="Veronica" data-class="purple"><i class="dot purple"></i>Veronica</button>
+<button type="button" data-color="Sugus green" data-class="green"><i class="dot green"></i>Sugus green</button>
+</div></div>
+</div>
+<div class="invite-row">
+<div class="field floating invite-premium"><span>Invite team member</span><div class="input-wrap"><span class="field-icon">✉</span><input id="premiumInvite" placeholder="Name or email"></div></div>
+<button type="button" class="add-member" id="addMember" aria-label="Add team member">+</button>
+<select id="premiumPermission" aria-label="Member permission"><option>Can view</option><option>Full access</option></select>
+</div>
+<p class="hint">Only people invited in this list can access</p>
+<div class="members" id="premiumMembers"><div class="member"><span class="member-avatar">J</span><strong>Janiya (you)</strong><span class="permission">Full access</span><button type="button" class="remove" aria-label="Remove Janiya">×</button></div></div>
+<div class="form-actions"><button type="reset" class="btn secondary">Cancel</button><button type="submit" class="btn premium-submit">Add list <span>→</span></button></div>
+</form>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="js/app.js"></script>
+</body></html>
